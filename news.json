@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-11-28T03:42:52.870Z",
+  "updatedAt": "2026-11-29T02:48:23.891Z",
   "articles": [
+    {
+      "title": "From Obesity Drugs to Cancer Treatments, Chinese Biotech Expands Its Role in AI-Driven Drug Discovery",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wbmdvajF5LUpkM3puR05xUzBoUU5UazMtMm81ZUZ1LWpkS2JWZ1RLVEw0WlY5UGdLVWktbVlrMzFJdGhrMXlyQmVMc2J5ZjQ4M2VQYlJoQjJqdw?oc=5",
+      "publishedAt": "2026-11-29T01:48:40.000Z",
+      "source": "https://economy.ac/",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Fujitsu's AI pilot cut lung cancer trial chart reviews by about 89%",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcjZJX0h4TV9CMTZUMW5jZEh3NHgxR01OWG9CS0xTOE5wRXhXSUt4ZkJ1WUZ6Q05NZUJwX01SNmtYbjNrbGFzaWw0Skx3ZUJQckVyTWtSbDMyQlpCTUUwVUVoZWdTdVJnZENlSE9ybVRDOFBuMnhKZjF2ZzUxelh4dkJsY0NWdWdONWJIRGN5R2hINXc2UllOdGx0cVRWVmQzMENTYjBFUlYwRHBvdWxhRldYeHg5Zw?oc=5",
+      "publishedAt": "2026-11-28T17:01:00.000Z",
+      "source": "MarketScale",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Tencent Shows AI Designs Peptides That Shrink Tumors",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDhmTU1KMlVhV0tiOGpFMFNSSnVDNUZTVFIwb2h4ZDlOSEVOOUoyR3d5RHZvRG5XeDhVcTlPeTRSQzRHa0hkdGliZDVXeWhDNW5seEpnWUlYYThUdzJWSkF0N0FraGpYdEFvNEdrYVZSMzlfaWRTSkJ1VTBtcXFpdFdjcWE?oc=5",
+      "publishedAt": "2026-11-28T06:38:05.000Z",
+      "source": "Wisevoter",
+      "category": "AI in Clinical Trials"
+    },
     {
       "title": "China achieves breakthrough in drug discovery using AI.",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUlTS0pzaEl2eXZZbkJrVHJmQlVGeU5ISTU1ZmRlblhPZDlFTEl6dXl5c19SdF9KcTRjanAyUy1GZHFHMUdnR0RsSUd6RXJSTFlmendWWWRyYWlCUDRPRUxjZFR3UkhreFlmVVNGckRGVWo5Z184emplTFlHTElVQkpQYlhtRDYxOU1VWmNMSVg4UQ?oc=5",
@@ -20,27 +41,6 @@
       "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNZzVJRy0tdG5Wbi1ZV0VHQWFFMFBZbDMtcEk2Vjh6M1JzOEw2SHIxY3FPQ01jeko4WFFfaUJNYUlqOEdFYmdISHJYR3RSZkNUMDlMUS1IeXZzNW9GM2VoZFVyTkV1TUpfSjUwdGd3OGN6VXFqZ3RvNEI3STJ1RnZvd1dKZjd4cmRtdWotZ3Zpd3BheXVHenlreTRJM18tMjA2TDliUmxlRkpaMXl6QXV1aHdTVFFhWFVwb1RkZnRQVnZuaV9iS0lCU3J2d0l6MmRSa2FEb2hGdF9xbG1mTzFRdnk4N1dqSnhmQ0RYM0xTOGdDVkFRWWFZN3VXVHpqbnBnX2RyeW1NTVVxZk5XNGhobHc4SWRLbnBlSlRtdU1CSWladmJyTHBsMFNrNzNWS1J4X0ZmWG82SWhDeDQtUGdNbjY5SUZOb0RWWnVsQnZ0RQ?oc=5",
       "publishedAt": "2026-11-27T14:34:36.000Z",
       "source": "The Globe and Mail",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "NIH Issues Four UM1 Funding Calls to Recompete the Global HIV/AIDS Clinical Trials Networks",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGw2a19VdEQ2OWpzVGFIMUNVNkt1UjQ5VkxOSzA0V1U4WnI0dXJQV181TkZ0cmhSeXdmZndPbEpGUEctaTVFTGtLUFVMYk1vOEY0LXR6Tl95dmF1QWU0dTZmMWhBQ2lIRndoSnRtX0xxZ3hRUGxNbkNJZW1aUnFnRXZTcVF5OG9NalowcTlSTng1UGlK?oc=5",
-      "publishedAt": "2026-11-27T13:36:36.000Z",
-      "source": "CASRAI",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5",
-      "publishedAt": "2026-11-27T12:30:08.000Z",
-      "source": "South China Morning Post",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Cash in as drug companies get an AI boost",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnc1V0VJTFY2elhCTDhqemd2aC1vMzlJMkdmV1BvVkZaM3QxNGhkY2l5Sm9maVdFM21zRFNPZGpya3RhLVA5SVRfOUhQS29VSU9GYTQyUW5oLWdxUWRmRnZxdkM2dTVid3d4WEJVd281WWRSZTR1N2p1YnlxOTFLMFZYUDZ3S1UyX2pCcWY5UlRlc00?oc=5",
-      "publishedAt": "2026-11-27T12:30:00.000Z",
-      "source": "MoneyWeek",
       "category": "AI in Clinical Trials"
     }
   ]
