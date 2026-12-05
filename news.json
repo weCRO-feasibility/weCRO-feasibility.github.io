@@ -1,11 +1,18 @@
 {
-  "updatedAt": "2026-12-04T10:55:18.027Z",
+  "updatedAt": "2026-12-05T03:20:22.865Z",
   "articles": [
     {
-      "title": "Gilead expands AI drug-discovery partnership with Genesis in a USD 1.3 billion deal",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYjlPNUhCUVJ5Sm1fdHVEdk1iUFEtNUYwdWpkMXFpeGNkdGFOdDZ3UVIwcFJiY1BuN3c4SGczSzNpd00tSG9iR1oyeWI3aWFjQ1NHbUdIYS1jd2MtX1dFR1FOV2VLZmJyYXhsT29HXzlyNFlhc2JmREhTbk81RXVQSmhRckpLQnpVdFhuXy1qaWxIMUFfaEJJa3JfVnVOS1BJS0pfMHRRZG1aT0FJMVQ3a2JVNk9VWkNtMFpVc2hDRQ?oc=5",
-      "publishedAt": "2026-12-04T10:20:15.000Z",
-      "source": "Spherical Insights",
+      "title": "EyeWorld Weekly, December 4, 2026",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WVlM1OUFFSkJzZmtxTFVoSExBYTNoQ2cxcVBPRmlsbXItM3pTaUIwdzdOTmxuT3hVQjdqWkRqMnJwdzh3Y3VvZVd6ZUZBVldrc3gyQkZOVEV3bXhTYU9GUXl1c3hvMmFMVmZFNDZ2dw?oc=5",
+      "publishedAt": "2026-12-04T17:40:04.000Z",
+      "source": "EyeWorld",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Less Is More: AI Sharpens Boundaries in Medical Images | Newswise",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUotTklCTldkWnpxX21vb1Byc056a3pvaXRTa1A1aVhFRjI3el9pNllXWG1pOTNnZXNQUmRhTlphMUpfNjlQZmFTeHpGZ1Y4VXBVTzZ6MzFQblk2eEFFWVMzOWNQME0wYnZQVVgzbGlJUDRRTWMwY0M3NzlSY3RDWGJhaHVyOVlsdDdJSDJzVkbSAZABQVVfeXFMTmFKLU5JQk5XZFp6cV9tb29QcnNOemt6b2l0U2tQNWlYRUYyN3pfaTZZV1htaTkzZ2VzUFJkYU5aYTFKXzY5UGZhU3h6RmdWOFVwVU82ejMxUG5ZNnhBRVlTMzljUDBNMGJ2UFVYM2xpSVA0UU1jMGNDNzc5UmN0Q1hiYWh1cjlZbHQ3SUgyc1ZG?oc=5",
+      "publishedAt": "2026-12-04T15:45:00.000Z",
+      "source": "Newswise",
       "category": "AI in Clinical Trials"
     },
     {
@@ -16,24 +23,10 @@
       "category": "AI in Clinical Trials"
     },
     {
-      "title": "Assuric raises £2m for healthcare AI compliance platform",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOEJNSWVSaXd6NGJjTzRWeVdZLXlMalJabkp1TGtWZUJqNTByRmNJUGxHY2ppWHJTVVo3c1F0OTA1dktucDhlVlk1SzNrX2VSZ2N3RFJqckVyOEdsTUFvTGlLVzJKZWQxM3BadmxwLXN0bjJya2lUOHNibkpRTGJhczMzOTJRX1FTamFhN2VadUY3cEZSSUxMM1VR?oc=5",
-      "publishedAt": "2026-12-04T07:37:00.000Z",
-      "source": "Home | Digital Health",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Proteina targets large-scale antibody testing as AI drug designs multiply",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXdhV2w3WFpBQ2l6ZVdhWG1LZnppWl9SMThXVVpoaWRURzJtOTFJQU1ZSFQ2eUxPUEFrOS1oRWkzamRUaTZWLVlnbDRXSmRKdnUwSmhJU2NmSDhIWW9DQkxCTTBQSHMwTU9BUzB2VldBV3J6c0lVV3JJazBCSmdHQ9IBlAFBVV95cUxQWHVRZ19TQUxBX3A0UE1oemk5Yy1Ec1lSalJRQXJnX2lUb2RJT3hjcElmRTFMbEdHQ0xYblFBSDc0S01GWktocXMzWG16ZVJVMko5UGtmdzhRR2wxZHF6V2lfNjVVQnl6VUM3aXJPVzJjcmRuWmJrNHhDQXFSQnp3WXJUZ1dCTHo5cEswazRTZm9MOXJL?oc=5",
-      "publishedAt": "2026-12-04T04:12:00.000Z",
-      "source": "Chosunbiz",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "AI models can identify urgent patient messages, study finds",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ydzVEQ19qT0REeC1YdTNUQzZ4R21SbU9ZeVZxdVJESE01dmRkc3UyRGN5aHZBV0Zfd01wNXlxenFWM1BnX1dhUHBBYXVJaHZudTRNdklhZ2FodFZYS1dKV3NpOEtRMWRkWGc?oc=5",
-      "publishedAt": "2026-12-04T03:46:31.000Z",
-      "source": "Daijiworld",
+      "title": "Can AI expedite medical imaging? Yes — if we can trust the picture",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlR1M2dXOHl1ZkwzX3ZBQk5JZEFHQjJMRlotRWdXMGk0OXVib2tmcm9wVWpvY2VCMWtQT24yWmMwUnNVZEdlT25IWHlTQnM5Wnk2VjRlWi1TOXZXT3UwS0xQbWVoZDllMXNvdS1vSDV2MGVjU3pmVVgtRGxDSEFraFJ5VzNBcE1zMDFtRGNCajZNNk5GcXlQbkY3RFY2bXMzR3FRbg?oc=5",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "source": "Technology Org",
       "category": "AI in Clinical Trials"
     },
     {
@@ -41,6 +34,13 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95dDZiR3BmNE1aS0tjRHdsYVFVZENJdVU3Wm92YmVaMWZxb19QbG5yMWVPV0lnOUVOLTdTNXRTVXl4UmRNSm54aEVxSm16Z1lLa2c?oc=5",
       "publishedAt": "2026-12-03T21:55:29.000Z",
       "source": "Oncodaily",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Biosimilar Pact, Clinical AI Ranking, Trials: The Week in Health",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaU9EM0V1MDczQmF2dWJRNXozWXZ3cWpZZG5lcGluS1RhV3luSDl1UWgzSE9vQTYyWl9oM3IwbGVSR0VzRHVtaU9wXzNCTDdnMjNscVdmYUZ0R0UyMkhrNHlzYTgwZmh3ZjgtTkUwRXJUcWxkQ3Vabnd5VWlQeDROck1FT092dVZMU3hUeXQtMXpucmxlbUNvMlpn?oc=5",
+      "publishedAt": "2026-12-03T16:14:49.000Z",
+      "source": "Mexico Business News",
       "category": "AI in Clinical Trials"
     }
   ]
