@@ -1,32 +1,18 @@
 {
-  "updatedAt": "2026-12-06T02:57:46.016Z",
+  "updatedAt": "2026-12-07T02:59:29.978Z",
   "articles": [
+    {
+      "title": "AI modelling ‘could help biotechs prioritise first clinical indication’",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmNPb0VqNkxFRWtZZHA4X0drTUR3VnpuclZSSmJNNWVnem5PZ1h3djJ6dWFGUDB4M0FWRUNiUThlNS1PdHZlYm9rc3kwYWRfTF80M0I3X1U1VE50OXlLT1VrdWg2TzVEMDRwc09hYkZQV1dxMllLM1pOYUNrQjh3TGVCblBLSGZISGlVYUJPLW5jbzZQZS1r?oc=5",
+      "publishedAt": "2026-12-06T17:13:39.000Z",
+      "source": "Laboratory News",
+      "category": "AI in Clinical Trials"
+    },
     {
       "title": "Evandro de Azambuja: AI, Precision Medicine, Clinical Trials, and Leadership in Focus at ESMO Asia 2026",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDaVY5Z2RBTnlkOWpHdVhtY0NhUHZMRUl4clhoM0llMHlpaENUT3oyaG5qeWZOajlQYUYxYWhOaGloU0V5R2ZqYzNzVG5OQkhkc2JGZy1qdjVQYU5oY21LU0MtOWtFdw?oc=5",
       "publishedAt": "2026-12-05T18:58:03.000Z",
       "source": "Oncodaily",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "How AI Is Advancing Cancer Care At OSF",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVC0zLW4zNl81cHdXekJIVWd6NHdIcDd2Sko1NmZxR2FVUjJqcFRxMlU0WThnOXQ2NERkYzVSaENhM3Y2RldlZjJ1c1NPQk5KbmRkc3dlZ2x2VGhydjloT25zSUxubFEzandsWi1ibktfUURtbWRLRnl0REZrTTA0dEJUVkhtU0FWYzJBeEctM0daeWs?oc=5",
-      "publishedAt": "2026-12-05T14:15:00.000Z",
-      "source": "RiverBender.com",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Oncopeptides and Mavatar Partner to Advance AI-Driven Glioblastoma Research",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yQzNnZHFIWkJqRlROLUR0Q1VaM2VfUjVHQzZJY0s5NFREZmQxTkF6a1RpZXFmekM3WXdWcG9jclhlU0VUalFzMkVuT0lfOHFUR24waU9LS1FXaUR1WWJZV0VmUHZ4VVNPcUlLZXRTSTd1ZVQx?oc=5",
-      "publishedAt": "2026-12-05T14:06:53.000Z",
-      "source": "Oncodaily",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Agentic AI Enters the Trial: Who’s Accountable When the System Makes the Call?",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOajNmVlhDUEQtWkVZS1RDT05OMFZQVDJoaE9hU2NsZnJxelJndWhLVG5rbElYVmVzNDlkZFR2S2Z5QnpyXzl6ZTJtUmlUWkxVYVR2OUhTeTBEV1dGWXFiUGtVS1JUTDVGYXRRcDhtenhnSGdrRVRXTVk5bHExSmpQNFA0dWFTVmVWMDJ1X1plM2VBek5EcHBDTG9hMVA3LUIweXEtVE5mQ20wSWI1TEJwTm94Rm96LUYxRzNsbC15SQ?oc=5",
-      "publishedAt": "2026-12-05T08:21:37.000Z",
-      "source": "The Clinical Trial Vanguard",
       "category": "AI in Clinical Trials"
     },
     {
@@ -37,10 +23,24 @@
       "category": "AI in Clinical Trials"
     },
     {
-      "title": "Why the Best AI for Diagnosis May Not Be Best for Patient Care | Newswise",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2tHWF9DT09iUl9ESWhWU05YSU1yWVY0SnFxTkYyUUxjM0pncnBPcnpYNy1Sck9CNW40WThNNVJWbFhQcWF3SjAtYXMxdmdPbU9iU1NWcy1zNUV4RXZfdk05bUotV2NTUDdpUGV1SmhUeW1Jd2J1dlNtQWZuZUlCM0Q3WFlXd3lqOWJaWEdGZEVKbWlzbFFkNDFzS3bSAZwBQVVfeXFMTXNrR1hfQ09PYlJfREloVlNOWElNcllWNEpxcU5GMlFMYzNKZ3JwT3J6WDctUnJPQjVuNFk4TTVSVmxYUHFhd0owLWFzMXZnT21PYlNTVnMtczVFeEV2X3ZNOW1KLVdjU1A3aVBldUpoVHltSXdidXZTbUFmbmVJQjNEN1hZV3d5ajliWlhHRmRFSm1pc2xRZDQxc0t2?oc=5",
-      "publishedAt": "2026-12-05T01:35:00.000Z",
+      "title": "NHS launches world’s largest AI-assisted breast cancer screening trial",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDck1wb1JrUWRMeGdrM0ZwcFJyY3Q0X1FPY0hRUlJyQkpwSy0ycHV5N281Wlp3Wmg3eEpGX2VTSjlwTXE1a2pnM0hHWHhTMGU5NldjcDAxNnQ?oc=5",
+      "publishedAt": "2026-12-05T01:47:34.000Z",
+      "source": "The Cancer Letter",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Less Is More: AI Sharpens Boundaries in Medical Images | Newswise",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUotTklCTldkWnpxX21vb1Byc056a3pvaXRTa1A1aVhFRjI3el9pNllXWG1pOTNnZXNQUmRhTlphMUpfNjlQZmFTeHpGZ1Y4VXBVTzZ6MzFQblk2eEFFWVMzOWNQME0wYnZQVVgzbGlJUDRRTWMwY0M3NzlSY3RDWGJhaHVyOVlsdDdJSDJzVkbSAZABQVVfeXFMTmFKLU5JQk5XZFp6cV9tb29QcnNOemt6b2l0U2tQNWlYRUYyN3pfaTZZV1htaTkzZ2VzUFJkYU5aYTFKXzY5UGZhU3h6RmdWOFVwVU82ejMxUG5ZNnhBRVlTMzljUDBNMGJ2UFVYM2xpSVA0UU1jMGNDNzc5UmN0Q1hiYWh1cjlZbHQ3SUgyc1ZG?oc=5",
+      "publishedAt": "2026-12-04T15:45:00.000Z",
       "source": "Newswise",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Can AI expedite medical imaging? Yes — if we can trust the picture",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlR1M2dXOHl1ZkwzX3ZBQk5JZEFHQjJMRlotRWdXMGk0OXVib2tmcm9wVWpvY2VCMWtQT24yWmMwUnNVZEdlT25IWHlTQnM5Wnk2VjRlWi1TOXZXT3UwS0xQbWVoZDllMXNvdS1vSDV2MGVjU3pmVVgtRGxDSEFraFJ5VzNBcE1zMDFtRGNCajZNNk5GcXlQbkY3RFY2bXMzR3FRbg?oc=5",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "source": "Technology Org",
       "category": "AI in Clinical Trials"
     }
   ]
