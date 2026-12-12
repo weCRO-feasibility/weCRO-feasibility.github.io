@@ -1,18 +1,32 @@
 {
-  "updatedAt": "2026-12-11T11:23:32.428Z",
+  "updatedAt": "2026-12-12T11:42:28.860Z",
   "articles": [
+    {
+      "title": "AI, QSP and digital twins show promise in trials, but integrated frameworks remain unproven",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0tiZHlEb24zN0JfOWFXVmw1RUJtSUlQbDhxUWpWb2U4VW94azNGMlVuMmRncGg4eHlBZTg3RW1ucloyZjh3bXR0WkE5TjFYX1htZ2tvNUlyN05ucnVYMUZkNHVKYjlabFd4aDg3aUY1MFh1UnZOcjYxYUR4b0xLQVVlSTlUSWowRXdTS0RyNXFIRGlKVlU4UkJCVXdlN1NYcGNZQ3ZhYS1IaWNrdUFMMmlRSFo?oc=5",
+      "publishedAt": "2026-12-12T10:23:42.000Z",
+      "source": "Bioengineer.org",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Valkai Raises $250M+ for AI Agents That Speed Up Drug Development",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UUjIzVXhMZmtEaktjQXhqRmx3Q1JzeHhTSGZUR0pLS3F1U3d4TjFIdUFzQUFQT3dvQ1dDYmlJTE5kM1Y0RnhmUW50aTNZc0VQUEFB?oc=5",
+      "publishedAt": "2026-12-11T21:55:28.000Z",
+      "source": "Wowtale",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "AI accelerates healthcare shift from drug discovery to early diagnosis",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUE41UU1rR1gwNlRRVGQ4amV1Y2hSZkxCdmV3dVJaU1VQYjZGcnVTM3YwUU1WdVU4VFBrNXdCN0hyaUpQSTJqRlBoX1dmdENVRGRFWGhTQU1lX3hHZWk5RHRDVWdQeHJUdjZGTllwdFpQWEdtem1FUEJzM015MDU1WHlxTkFHYm55VHZERUd4cmVPMS00TG9xRHVlSDJUTDB2YmJSOWhUMmhYQUlmZlNV?oc=5",
+      "publishedAt": "2026-12-11T12:32:04.000Z",
+      "source": "Anadolu Ajansı",
+      "category": "AI in Clinical Trials"
+    },
     {
       "title": "Paradigm, Sanford Health Partner to Expand Access to Cancer Clinical Trials",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3ZlU3FsdFpzZzlNMmUxaERYWjU1Q0R6bHY3cFpLU0NickdkVHRZRGRDSkVCb2ZKMVA4QkJ2ZUhfSUVwTllydy13WXVlUUk4ajJFcjNKZmNxR2FlY18wZk0wVWxfU3JtUGhjTEgwMTNuWTZsY0FtTUM4enJZTUlQTU9qbjh5SG94RE5oVlc1cExhSjFQYXJjZHpraGtieGVQaTZtS1NieEYybkFt?oc=5",
       "publishedAt": "2026-12-11T08:37:00.000Z",
       "source": "Digital Health News",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Sweden’s Smart Hospitals Offer a Blueprint for Healthcare’s Workforce Crisis",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNEhTS3c1UGd0YnBpaF84bkFaOEZ5Uy1QejFLYVAxTmtQaDBfOTA1RTN1SlZLTDh3ZmVVdkgtSzFKckFEeXhETkcySXI5MzRvWENvR1NYZGROWFI5eXdkVTdFcWtqZ3BLazBicFYxTlJ2eUkxZUVpS1dON0FFZERQNWRIck9uYlNjUnJVTzJFbndiMEwxQ0VLdjRTc0xHMnh3RXhMUzN3?oc=5",
-      "publishedAt": "2026-12-11T04:16:26.000Z",
-      "source": "GeneOnline",
       "category": "AI in Clinical Trials"
     },
     {
@@ -27,20 +41,6 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2J3R1phUDRiWERVN1c4THExX295TF9DRjJCZ05GZjU0T2lwemxkSGp4M3pVSU5KSXZTS0JkUXBXN1BDbXRHdTM2QmRLN21SSFhYQ3FFWVY3aFlFV3JzYml0azNCUDc1UFNqVVlacXRoc3QyNHFXTVU1dkdlQTllcGotV3hTWV9BU0xnQkd4RzF2MFVUN1BXWkdrZGNpdHNtcnZzLQ?oc=5",
       "publishedAt": "2026-12-11T01:18:40.000Z",
       "source": "Bioengineer.org",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Medscape expands clinical AI to help doctors navigate conflicting evidence",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObU9sZWZBYUpGeVE4U3ZySFF0UE9SUTc2V0JnWWw4M2huUVZDcjh6ODJoT2t4X2lDNjBQN0tRZUVadkNwdG1DSVJuLThvSFdRd0dKSEhBaEg1c1BtMTdySXZoUm9XWENLWnBjQzJ6YjVjMnA0WXdmeDNXbUZMeW5jN0g0TE12cjJCMFVKdkhTdTN2Skx5SGpkZmNYMjlUd21NazBzRHJ3cGZJRUV2SWtmck8wS2llT2laaXdGc3BGbnIxa2JNSHRr?oc=5",
-      "publishedAt": "2026-12-10T19:00:00.000Z",
-      "source": "Fierce Healthcare",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Choosing the Right AI Tools Across Drug Development and Commercialization",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMDhmUVpKTDk4RXlYUE95YlhCQkdiSnBvUjRPTVByM2ZMY2gzRGxnMVBtY0VOSHhGYS1wLVJrUVluOWoyS0hJeW55aUQ2RS1Cd3U4MVhDVUhleFlFbEcwcUJNbW1Kc1U4UVdLZy1xQ3RCbHgyQjhSQS1RQmV6ZmVIaURuOUo0TXNYMl82aVJOYUtsb09oVUNjd3Frbm9OSjJqYk1CZVFRaw?oc=5",
-      "publishedAt": "2026-12-10T16:03:15.000Z",
-      "source": "PharmExec.com",
       "category": "AI in Clinical Trials"
     }
   ]
