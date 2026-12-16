@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-15T15:55:24.818Z",
+  "updatedAt": "2026-12-16T09:41:55.474Z",
   "articles": [
+    {
+      "title": "MICVO plus pembrolizumab shows 70% response rate in HPV-positive head and neck cancer",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTVFKeHRvQXFiejAzeHlrOGJNckhfREwtWjNEdkN2WlQyS0EwZXp3UVp1QmhmaHFRUUhBN3V2MFRMeF9uUWhfVTdnSUl1aVFXd2ltbXhnT3R5dG1HV2hNcFlsbEM4N1NXMUF3MUIxbmJjN2RpamdBZkIteHNDYTVsbkxXZkdXemNUODltcjRqWUpDdzJWM2kyYW0yRmJWaVJyNXQyNEhUellpdHY1NTB5c1JjTWQ5NXg1aG5pQzhUTUE3Q2syYWVv?oc=5",
+      "publishedAt": "2026-12-16T07:38:54.000Z",
+      "source": "The Clinical Trial Vanguard",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "FDA Grants Priority Review to Kyverna’s Miv-cel for Stiff Person Syndrome",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSE4tSjV2bURxSjZncFNHcTRqU1l4eE5JdnRadlUwWmNfcEsyZ1N5aUY3Q1phSHU4X3lxaFhzX2lLbjNuY2cxZHhZX0JGVVl6VnNUT0gzZWdLSW9ucVRhNTBVVlFBSm1NeDlJUm0xNUFMZzJvUDFONEJaT3h5RjJMUXBsVzl6Ni1WMXZlUllUOEt5UkxzdEZrcWZpNGZSOVFjRE02M0psVV9EQTJZbVlqcnhvWWlDOU0?oc=5",
+      "publishedAt": "2026-12-16T07:38:54.000Z",
+      "source": "The Clinical Trial Vanguard",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "AI set to transform drug discovery and regulation: Department of Pharmaceuticals",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWl9VWFpqRm4xSng5cEdoWHRTNUpEbkg5aWpiQWYyUG9IV0MtMktJa0twS1hsR1Y0cW9yM1N5OGhMLTFScDhWY1E1X1ZUMHZBZzhvMDVGczAwMjNNZ1RrQkkya1pVb3o3c3NLWDJYTlUxNG1SM20xTkdIbkp2RXlVOTFWVjFwR0t2aVhYQUJrbnF6VGt4d1JvQ2YxNDVXb3RXeERlTUMxdHk?oc=5",
+      "publishedAt": "2026-12-15T18:52:42.000Z",
+      "source": "DD News",
+      "category": "Regulatory AI Updates"
+    },
     {
       "title": "Japan's Takeda to switch on autonomous AI drug R&D hub in US",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlA0a0J6SU5hMjZfckp2eEFxaWZoV0JxV2NJRS01akpsQ1hhNGZ6RWNoNktLUEh5V21XQ21BQWJuMDBHZ19Ia0NlMUJHWjhQMmFxTG81bVBzV1c0akFUWG5fVHBXeDVocEltdmpEOVZINVBlS25QUEY1cnFqT2preks3aGVWM292UFFkWnVSRHdIanQwQ043N3hjU2NJeWZ1RDFYRlNBVm1EeUpoQnc?oc=5",
@@ -11,35 +32,14 @@
     {
       "title": "Hair-Loss Drug From Absci Shows Promise in Early Trial",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSk5QcU1tUUc0aEV0TWhxN0liQTAyTzBqMlFTX05MMjRfSFZ5MjVRZUoxMllOT3ZFLXJWc3pneWZKT0xETjN0eW55ZVBObmdIamtzZVp0cEprS2pTUWNoYmNyQWxJRVI2U3p0QXNJNU9mYmRZWXcwbVlLSzdacXQ5STdsYTRJbHk2azZVaTBaWF9iLW95R2dOV0VXVnRiWDdCX044bnRfeWU?oc=5",
-      "publishedAt": "2026-12-15T14:15:39.000Z",
-      "source": "Bloomberg",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Pharma's AI Year Went From Pilots to Production",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN09qZmRGSUh5NmRkbHNoeFB5UnFvTEpPTmFyWU9JRWxiTWJxcVE2ZndlcXNfYzdaZUVOSUhUY2k4YndvcE9ldGtERjJ2V1FEM0NhdFVvWWxVLVhJSHBsMTV3cFpSQ3gwTTV5aGxQeGY3LXdOc2laNDVrNjdyYi1pbGdybnAyUQ?oc=5",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "source": "AIM Media House",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "AI Hair-Loss Drug Clinical Data Delights: Absci Soars 90% Pre-Market Before Turning Negative; CEO Touts Best-in-Class Potential",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5paHRzU0NhS1Y1ZlgzV2VWdkNEQVVhNHZVbFUwTDQ2ajJwNU1wa0xKZXlzWUFGY0xNNnBZWUQ3SUJaQUVfZmNua3hhUDBPMms0dkN6N0dRTHB2dldFb01nRFhJV3hoX2ZxVkNpaWlBS2dERUx1M3c?oc=5",
-      "publishedAt": "2026-12-15T13:55:00.000Z",
-      "source": "BigGo Finance",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments - Marginal REVOLUTION",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9IVXBvZVNaYlhWUXZyZVRBNmoxcnY2Wm9iY3U0dC03WDk5dVp2RHpQWFR3c2JhUG5EdkpB?oc=5",
-      "publishedAt": "2026-12-15T13:14:33.000Z",
-      "source": "Howl.Link",
+      "publishedAt": "2026-12-15T15:28:21.000Z",
+      "source": "Bloomberg.com",
       "category": "AI in Clinical Trials"
     },
     {
       "title": "The Physician-in-the-Loop Is Not a Safety Net. It’s a Confidence Amplifier.",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONjJzUUN0NXlhZE9HRHhJWUQzSjdRNlloaXh5SU9SZjZpMjJJcXdmWUR4aG9BdHl5TlRNUi16STJKbHg5MkgtbUpnVkRpbE5ac0RYamxZLTVCejNLcUt0MUxZYTB0VFhHSmpYemFPYUMxX3BfcnBka2ZxM3hoQWhNTkVuU0JwY0xMUmNTdUpBVkd5OXR3dkNKS2M3MC04azlBSUVON2RFNWh2V0FDTlVkOFhGbllRS3lwMHVBZ3ZTeFlTQjZOaFFWTl9iWQ?oc=5",
-      "publishedAt": "2026-12-15T13:08:57.000Z",
+      "publishedAt": "2026-12-15T13:08:50.000Z",
       "source": "The Clinical Trial Vanguard",
       "category": "AI in Clinical Trials"
     }
