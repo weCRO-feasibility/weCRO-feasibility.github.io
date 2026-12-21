@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-20T00:28:42.393Z",
+  "updatedAt": "2026-12-21T00:54:34.222Z",
   "articles": [
+    {
+      "title": "AI for Cancer Research May Speed Drug Discovery, but Hurdles Remain",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdnZfTFA5TTBjY3hTQXNMalp2MjFMWUFzOTdYZXZERTJnZEFlVEZsRXZmcXdheTNMcDBxZGRURVZhUmN3THFlU1VSallvY1RvUTBwRUQ1QV9OTGthV2VHa3hHZlJ5RVZZSGN1dXMzcWs0TVV5M1ZKemg2UnlKUGxyNFMwRDNIZmlycnJZOVBsdEhmdnBUcFBLUnZvZDFMMHFuRnkwTGpTdHZob1Jp?oc=5",
+      "publishedAt": "2026-12-20T09:03:17.000Z",
+      "source": "EMJ",
+      "category": "AI in Clinical Trials"
+    },
     {
       "title": "Lore Gruenbaum: Second Grant to Blood Cancer United to Advance Agentic AI in Clinical Trials",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcTM5NkMzTjJUZUxQX056U01OX1A5ZHlSNUV1WnVrVVdybk51NTV0aHdydDNaR21rU3FDQmpsZjJkQ3dKS2ZJTXhTTEtYOXN0X1ZRcU16YkhTSTBGX0Exb0ZhYktuMlU3Nk5WSmZxNDI?oc=5",
       "publishedAt": "2026-12-19T21:58:09.000Z",
       "source": "Oncodaily",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "SER-252 Shows Tolerability in Phase 1b, Serina to Seek FDA Meeting, Serina to Seek FDA Meeting",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaXBxVFdpNXBjcGNyYkZMdW5WTjNFaU0tSjRhcHFPQ3RBWUJENkZCYnhWTF82cnRLbE9BOTI3U3BfUG8wWDZaTHJ1dEs3UGFPVkVSZHl1bTVqVHFEQUl0YllhM1pLS0tkX2lNTUI0U1RBTHE0MzhnTElGRlZFanBETWVfSk00M2JTRnNoTjN0dUlvN19ULTFFYmdjQnpEclVIOHNwSHd1NktXSV9OdnlYdV9XSjl6Uk1Oa3BkaFhPalE4YnJtNi1NTFJKZHpIczNmaVE?oc=5",
-      "publishedAt": "2026-12-19T07:44:35.000Z",
-      "source": "The Clinical Trial Vanguard",
       "category": "AI in Clinical Trials"
     },
     {
@@ -23,24 +23,24 @@
       "category": "AI in Clinical Trials"
     },
     {
-      "title": "Could better medical imaging be closer than we think? Yes—if we can trust AI’s pictures - UMBC",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIM1Z2SlAxSldOUXlLUXdJOHNEVGh5LThrWDNNdnFBRzVUekZHaVN4ZTdhNEgxZlhqcUpraXVMcTVNOEFUb01nTU4yeXJOc2hEVlBTT3hPNDZCS1lQM0F0Mk44LUxvVUR2QVNHbGFKOXI?oc=5",
-      "publishedAt": "2026-12-18T20:08:31.000Z",
-      "source": "UMBC - University of Maryland, Baltimore County",
+      "title": "FDA proposes its first major clinical trial overhaul since 1987",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYThaeEk4SnI3TlFVTEdLQWhqVlhRNVY3TkRZQkM5RzE3Vkc5MnFIZTAxd1J2N2ZwQzBxb21RanNGQVc0WXhtNlNVQWZod2xuLWlubFRvNWRqVm1zbExURl9GZWdQQW1kVERhWTFvTUhCeVlWd2F4ZlpCTzByN09feEFReHVQX0FNUnhLb2s4UjFwdnR1WWJNN1ZKQ0xHTHVsQWpJTEtvSWRPZWliNHRkWk9hWnNTcWM?oc=5",
+      "publishedAt": "2026-12-18T17:06:04.000Z",
+      "source": "MLQ.ai",
       "category": "AI in Clinical Trials"
     },
     {
-      "title": "PharmaMar Launches UNIQO: AI to Predict Cancer Progression Across 11 Tumor Types",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mbm42enVZQTNTNFBGNnJPZDM0akpveXN5UmNmU1JTaVlGSHZKOVpjRm94ZFB0Q0NSVnlDWV91Mi1zQ3l2cjhHMzB5SXB1NHJ1OFExRl83UWMxZVF1ZXpnMWROaGNTUWM?oc=5",
-      "publishedAt": "2026-12-18T19:27:29.000Z",
-      "source": "Oncodaily",
+      "title": "Clinical Studies Show AI Helps Find Missed Lung Nodules, Early-Stage Lung Cancers on Routine Chest X-rays",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMGdHUzQ3czd6RGdzTnItMExvMnZRSGZyTkppYXhUVWVrQ0NBamlzQTA1RHhld0NSMDNZOTR5T2hzUGhNYm5VMXJLOXVoRnpDZFpNMGpDNWxoSDBfTUJfaG5Va0JDeGoxbWtlNGIwM0pPcTFZa2Mwa3FnXzlNMlkwN0dBZ29RazNEY2Zub3hMOEg2bkdXTDd5OGE1QlBjLXRNMDhRamt5dXRfdWtXMF85djZLc0lONlliV0pldlNZTQ?oc=5",
+      "publishedAt": "2026-12-18T16:53:57.000Z",
+      "source": "Imaging Technology News",
       "category": "AI in Clinical Trials"
     },
     {
-      "title": "GLP AI, the GLP-1 Tracking App, Finds Online Weight Loss Posts Run Far Ahead of Clinical Trial Results",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcVFCbTRBX1FvQWhVS1RfSEliNkpzbjMyVkxQbFFtWExhUktBT3BnT0dEQlBzdW4waGNTcjdmcFR4dGk3RW5rRDg3RVR1QWp3RGdnY0poaFdJamx5VXRXVnVJaFhDZ3YyTjRXSHM3eGlTYjhKanNZWjF4RDFPTVVRZHpoYzktaF9jd1FJcGVKU3M3V2toOUVmTnAybnF5bTVmM1FFNDdzZXhsUFZHb1phTzNLNk5ZYTd2bEpjdFp3Yk1NTjRBUUVxeGpIVDUzSWJ6S2JlejdzU0V0VFBwR2x5U3NETnZNdjBhRFFHUElR?oc=5",
-      "publishedAt": "2026-12-18T17:10:10.000Z",
-      "source": "Florida Today",
+      "title": "Biowings Therapeutics Raises Over RMB 100M Seed to Advance AI Drug R&D",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSTVnM2IyXzVGTUZmbEFOMFNKWmVsYkNLSmJrSTdTaEdFRnZGdzMzcFZqLXdiM1RZNzZ4RnR1QWgzQWF0S29NMjNUMDlkbnJlU0ZkeTEtMXE2QU0tVmZHdzl6TnpuajFBLTd3d2dBSS02ZzI1bjNSMDdpcGRiNE1IWmRGbF92emNMaGNTN3hBU2llY2RfUV9kcHNrVEM?oc=5",
+      "publishedAt": "2026-12-18T13:26:07.000Z",
+      "source": "Unite.AI",
       "category": "AI in Clinical Trials"
     }
   ]
