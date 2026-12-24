@@ -1,45 +1,45 @@
 {
-  "updatedAt": "2026-12-23T01:57:08.618Z",
+  "updatedAt": "2026-12-24T02:14:36.252Z",
   "articles": [
     {
-      "title": "ReviR Therapeutics Completes Phase I Dosing of AI-Enabled RTX-117, Targets Phase II Trial in 2027",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeDgxNTFLSGdINXd6VjE1R21nZFJSNE1NN2laWTZYYkVrOWlEVDNVbWk3cE9GWFUybHMxc1IxU3lCZTAwb3RlaDJIcXEwUVEwLTQ3SnkxM1k0MWN3RXd1ME5TS2hCQjJPSFd1VElkb1pxWGc5eEtzQW80X1lFQTZEekZVa2M2YjVNaHF2QUx2R2VQakNVYWU2aFJpWFVyVnBRQzJ4Ump6WmgyUGkxd2wwTjFhOWNOaW1WWU5MblNlQnk3OUxTOFF2b3RRMzFmZWNGSzRId1Jwcw?oc=5",
-      "publishedAt": "2026-12-23T00:22:30.000Z",
-      "source": "BioPharma APAC",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Oracle (ORCL) Lands Federal AI Workforce Role While Expanding Into Clinical Trials",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0xBSTZjUTFxcXl5bV9MdmRIeEpPZDRIMTZFcDNsbVN2d25ENmxlSjlVRDV4RHNXOENUX1gwRjRFd0RIa2hTQ29VMXhiX1lOVWs0dzNiR3ZVVE5SZVVQMV9SWFRlWVVhWVV0MFc0UEE4dzFqQXNNOHdZQ1dyakNaWmZhUEVmRGx0SWFmeU1xXzVrbjJDbDVj?oc=5",
-      "publishedAt": "2026-12-22T19:09:07.000Z",
-      "source": "Yahoo Finance",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "A framework for building a sustainable ecosystem for medical AI implementation in healthcare institutes",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TEhDYkpQRjI4NjN1Qm16RkVpdm5ZZEVhbzVfd1B4QXNGZy12eWNjUGc4MUhGbnEwU2cxOTZqWkFld1E1X09hZFJ6UnNkZlM5Ql90cFV5YXdFTTV6M2tF?oc=5",
-      "publishedAt": "2026-12-22T18:40:59.000Z",
-      "source": "Nature",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Formation Bio Licenses MIV-711 for AI-Native Clinical Development",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTdBcXMyNVhCZ3hrNVp5YVlTMWJLdDhMZXZwM184TXdjOVBUWExjS1djdFJNM2I5VG9wbk80U3BXLS1XWGtyMWpoRFRJZklwcExaS2Roa0lBU3R6YmsyOTR6d25VRjZDQnNlMHlRX1Y2U2RoMUdJUzVyai02S1kxZUxNbmhFWTVDWkk2MHZlMlg?oc=5",
-      "publishedAt": "2026-12-22T12:41:01.000Z",
-      "source": "Unite.AI",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Personalized mRNA Cancer Vaccines Show Promise, but AI Still Needs Validation",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUQxVjNHTTI1MjdZQWhUVmhRejZvN3E1dVBnQzFoTV9hazJpU2RmRGZfWFFZRmt2ZThYTllDMUp3ZHNyd0c2SVk4N2JKYzdienBsS3pSMVdDMHctWTJBUzl3NlE4RU81WS1qLUd4WVkxTkMxdk1LTlhaejJjZmNncnBzZklTNTdlb1RmR3djSXB6VWdQSkFES3NIdGVwOWNMUjB3?oc=5",
-      "publishedAt": "2026-12-22T12:06:45.000Z",
+      "title": "AI FFR Tools Show Promise, but Clinical Validation Remains Limited",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWNPQzN5Z0xTMTM2eTRRSnZRNkxtZEFQeWFIamNpNGNiU0x0cjdkbF9DX2NCUGQ4QnByTHJaNmxkaEx6ZkhGd0NhMGlpZG1CTW1Rei0zRHVab0ZZOTRzdjFyczkwSVY5ajh5SThUTnRpZGhuR2NIdmVjMy1rLW5sV0QzNEJYX1lnMmhnQy0yN0ZJSUJQ?oc=5",
+      "publishedAt": "2026-12-23T15:15:45.000Z",
       "source": "Bioengineer.org",
       "category": "AI in Clinical Trials"
     },
     {
-      "title": "Advarra Framework Guides Clinical Trial Study Design Software Evaluation",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZUpiQ2ZDSjlzdE9vcWpINjdlYWtDc1hGVXpmMEJOMGY5VUxmbml4WnNiNTVuckhOYm9mRUhEb0NoelJXUnhQRWF2Y2dxbTh3SFRLYXBoTEZmQnNiOU04X2ZqWHZaWmU1Y1dYbXFSUFNqbERPaDhENnd4VTBEY0Zfb3JCSFRheFNWcDBBeHNTTE54UVZ0bkM1TnVrNHBsamNJelc4SmkxdTQ0ckRaRWM2czdxd1Q1ZlE?oc=5",
-      "publishedAt": "2026-12-22T07:46:15.000Z",
+      "title": "AI Measures Eye Anatomy, but Clinical Benefits Remain Unproven",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUVRYNlpPbGVtUGY3SU0wM2RSeURiVVVFYVhtQ3YybmhQSmhGZDI0OW91bDJhYVJueVhuQzAtbzk1TkQ4a0RlTldpRWpvUUZ4LVo0UDR5NzQ4ZnBzZ2RnS0VqSHMxeFlVbkJuUGh0d0c0enBfdXUxYnpMRTVqNTNGQjNLT1pYMk8zTXJKYzlOQQ?oc=5",
+      "publishedAt": "2026-12-23T13:40:23.000Z",
+      "source": "Bioengineer.org",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Alibaba-backed AI Parkinson’s drug wins US FDA approval for clinical trials",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOTlnVGFuQktQaEVEck9rd3FEclpDMkJKTHI4dUF1Q2Jzc3ppbUQ1S0NUZVpDcWJMYXFLYzRRSTVBWkZFWFZEbXFGMjN5ZktvX2FuSEZHb0dxRzFUSmMwV3NYTHpQXzF3MkZnaTNxaWVWSGhsMFRrc25haS0zMXRTbXhtclJYOWhlSFpVekFlQkxyUU5OOS1DT3AycjlWazZPZ09uT19RdWg3N3ZCbG1MamU2bWctaW40eUdHVnN0dmNmMk9sNGdsZm1pVU9maWVS0gHQAUFVX3lxTE84X05KNzVHbWg3X3ZGcFZuaFpyUEx5a0lnc3k0QTRSODNJMGZOUjBISHR1Q3VJeFhDRWQ5SlFnQUdkTFNMeDFYMkpzbTRhZFQwXzk1eVNLU3NJc21aREZtUEpfb05NMlpfN1ltUFM2ZGx0YnpscnhfdklQWkNBdHFzMzAxNWp0Uzh6Vm02X2FTaU9uV1B3dk5ZcW5aY2dOeDd1SHU2UERpQkkyaWcyNnBGRnZnWnJ4SFp1d0lUOTRrNXNxMHMxRzRRTHFzS1Mza00?oc=5",
+      "publishedAt": "2026-12-23T11:36:14.000Z",
+      "source": "South China Morning Post",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Alibaba's AI-Developed Parkinson's Therapy Wins FDA Clearance, Paving Way for New Neurological Treatments",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdFgtREhMaGdmblViUlVzYWNLNjZRRTRsd2hBX1dJSVEyMWNzQ0swSkx2Wkx6QTJ6VHkxVEJfSVRmTHRrYzltNWtseW9pM1ZsYlYtLTFaTmZ4LURSSGViblFocEpQS2ljb2g5dEdpLUFjSFlGMXVwdXNfT3Eyc29yTTdEQ3dQbnc2Z21nSkk2MUFiMVpZMDdmaXVVaGVpanlkMVVwSDV5NnpEbW1ueHBHNUtiN3pVU29TQXVDanNxMVgtNWNiS1RtTkR3MEpkakFz?oc=5",
+      "publishedAt": "2026-12-23T11:25:52.000Z",
+      "source": "Yicai Global",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Abu Dhabi Health Research Centre expands active clinical trials and research into AI, digital health, and robotics",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWl9ndHNKWEJKQXZHMUhOWmFMOHJRNmx4RngzMC1NUlR4VzFLOFZGWXQ4Q3hUYm1qTXZDUjdSZlhvczAwSV91WHNVcHNrcFY0OVVpeHZqbU1wc1BnLUlSQW83NkkyZTBNdy12dExONVBMYkVKNzFTLXlvUHJnM211bS10amplUFR2WU45bEI0ZjJDUE81ZTRRZHk4OUhZdHZmQnFqcjdMT0ZCd2FscUtrWjRmaUZ6eEh0cGlRZWp4UUhEbTJxYlYwX1BmdFkydjFTNkRVd3RMVi1sdjFlVjNUbjRNQ254R3p4Ukp2eA?oc=5",
+      "publishedAt": "2026-12-23T08:07:17.000Z",
+      "source": "مكتب أبوظبي الإعلامي",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "YPrime Report: Clinical Trials Need Site Rehearsals and AI Accountability by 2027",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRXRYMnZzYkJZRzFUR1ZsMGl0LXVxNXpwdjZlTnNXMGVibE40QnIzY3JKUGJVNHRtUTM3bndHVFZ3YzJlRUtTVkN5MEgwOHcxRXZHdUZwelpIaVVzbnVfWmtHcVp2UlRfNTRfa3BWTXI3T2pMcVRnX1RSSFVLeG1KWGNDc3NSWFA4bXpQTHZqYXZPUUUxem9yRDVkSzJaTG1xUFI1bHR0Y0s2YnpOczVBc3RrZHR0Uk45dWFiYjl2WjlPQQ?oc=5",
+      "publishedAt": "2026-12-23T07:51:18.000Z",
       "source": "The Clinical Trial Vanguard",
       "category": "AI in Clinical Trials"
     }
