@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-27T01:10:31.681Z",
+  "updatedAt": "2026-12-28T01:56:20.005Z",
   "articles": [
+    {
+      "title": "Arturo Loaiza-Bonilla Highlights AI, Precision Oncology and Global Clinical Trial Access in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qb0ZCQ2JVcVE0X3B2UUhFU3hpa1BKRG9OU2FRWE8wcjFxekU5TFJlTE5JbF9BaldpcGtpenMtYk5VVDBtOHlKelpsQWhHNWIzR3RwNXpVSW1raFlyY3RWYlM2RFJvMVUx?oc=5",
+      "publishedAt": "2026-12-27T19:41:30.000Z",
+      "source": "Oncodaily",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Insilico Medicine Leverages China Clinical Trial Infrastructure to Accelerate AI Drug Discovery",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNHg2cFRxVm10Ulh2bG5HQnp1UXZnaXRJUEZmQVBzRVZRb3l4OHFwQ2JWRlFhSncyRjkyNzBhRVNQYjFyZ2xscFA3MlMxaklja3AyUlZYT01wYjZzVGdYZk1zY1lyeTNWLXl4MUZQSno1WjBQYlhLSThWZDVRQUoxbHUyTGtORUV5SUNhdS0wN2JaXzl2Z2tUOU5zcDR0cTV5a3pfMUtUUk0tNHVGM3FpY2Q5UkZ2Mjd0SFljQ1RiaUY?oc=5",
+      "publishedAt": "2026-12-27T16:54:57.000Z",
+      "source": "GeneOnline",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Clinical trial AI company KairosHelix and supporters raise $15,000 for Nepal flood relief",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pZ3VrYWZnTHkxbmdkWEE2WUNjWXpXYTVidzVtVVdqVUg5MHRhZEs4MzdtenVCbHZHNW1XeGZkeHE0djZ4OGlRV3E2OXB0Vi1SeUtFbmFZQmo?oc=5",
+      "publishedAt": "2026-12-27T13:35:02.000Z",
+      "source": "Khabarhub",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Epilepsy Trials Are No Longer One Protocol Fits All: The 4P Medicine Reckoning Is Coming",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY1doX09VVV9CMmxfdlVUZkhvREhMWVM4NVhfaU03VVlOWVMxMmx0VGhHVnZyOFVnMkxLSGl1UV9DUzFHQ0pvRWhncFZoZDlxdTUxMEtfOTdBWW90ZzlucEUxSFE5VkI1YUVrLWFUZURBMGhtY3NiMFozZmlyXy1YTDdLdi1MV3VLSW1vLXNHeXE0RmhTZmZCeTFyaUNUeTE3NGNWcWI2NjJPOXhfeWhpQmwtUDlyVzQ1dEJfMkZRNzdfWFZ0Nk5CNmdoV0lRa2J1UW5kcU9aNFZtQXh0Y2JtZkpOTzhQQXc?oc=5",
+      "publishedAt": "2026-12-27T08:21:22.000Z",
+      "source": "The Clinical Trial Vanguard",
+      "category": "AI in Clinical Trials"
+    },
     {
       "title": "Price of Live Monkeys Spikes as AI Generates Biological Hypotheses",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbEFpZ0hEMVhxZjd1SUkyS19JU1EySThTZUh2Q2VqTWxiOFNOeVNIbmc2SGNTbHh3dU9KcVlJbUFCZTdMdTl6T253a1pFRC1ZUG9zSktzRGhiTjR1dDVIMnZkVXA2Yi1CWUJQRV9yLTMtR1RQV1M5STVBV1VKZnV4dU16SllSS2RkalpWdDl3?oc=5",
@@ -9,38 +37,10 @@
       "category": "AI in Clinical Trials"
     },
     {
-      "title": "EMA’s 2026 Ambition Sounds Bold. The Mechanism That Could Break It Isn’t What You Think.",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYkdwQ1lNV29vUjhzTzU0MTRla240b24yREJ6WTR1VktkQWNUVlZkMC14SlBkYUROR0ZIdU1VcUFkbXhtNjFHbVhscGVJYzJhdmM4Y3pBU094aF9pbmdUUTNSay0yLWE5TGRVN3I2aERpeG1NQXhXZXYyQWlabTlaaWJ2QWhXSUhUakctLVQxX1RQMjVEMGIzS1VBdzBNaklZOHlVRklDZi1aY3NfVjJzMld5dXNTT0l3QVJFR0l1eVAzNUFBcWZDQmthRQ?oc=5",
-      "publishedAt": "2026-12-26T08:33:04.000Z",
-      "source": "The Clinical Trial Vanguard",
-      "category": "AI in Clinical Trials"
-    },
-    {
       "title": "Lunbotinib Gains NMPA Approval for RET Fusion-Positive Lung Cancer",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLXgySlc1eWk2aTh3TWlaM0xSQUp2V3YzTWh1MDRuQ01hbTAzNFNBdFN6WEtqLVNOSDVEanJzOG1XZWdpRnBkczNkYmphVUozUk9LV1UwWFJ4MUVKRHdMbVBvcUVlQ2xoR3RoOGF3ZmFnNjBDV2FVRHM0STJBcVpySE1VeHJtM21NbDNZaGd5NlZQaDhNY2ppbzcydEt6bHNRQ0xyWXA2TU1PZzZCMGlJ?oc=5",
       "publishedAt": "2026-12-26T07:36:22.000Z",
       "source": "The Clinical Trial Vanguard",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Helfgott Joins Advarra AI Council, Warns Against Tool-First Approach in Clinical Trials",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVV0cG82NXZSc1dzMlc3NldaSHBYNTNlTHNiZmc1eDUtYmdvUU1DZ3JUTGhHWTl5Zk5sNTg1eXNiNFBKUi0zVHYwekhLcjF2YmJkbVBRaS1KclBxUHhfc2JnaDdkNERINUh6QUtyQnBzSDZ3ZWxiQmgzTFRlUFRJRWpPMXlmTDUwYzlJU19Yd1dENXNTbXlBZjBzT2VZaXVVUnk1NnZTeG00UlpXc0NpaUc5Si1id2pEeUdpWHI3WTBOT0ozVkNXMmp3?oc=5",
-      "publishedAt": "2026-12-24T07:46:22.000Z",
-      "source": "The Clinical Trial Vanguard",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Relmada Files IND for NDV-01 in BCG-Unresponsive Bladder Cancer",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjlaS3ZwbDRVVmF1Ty1PVDVBaFdMYmdhYjVwbUdIdklpaFRkbU44TDloa1dPRzlidTlSdmxhNnNlMnp5SVVsTzlCUl9nY1MwNU95NzFlUlRxNEVVQnBrWktpaGltM0I4ZTJzRnNxak5ZNGZfcjdqZ2J5R3BHWXVrcWFuRHhNRVZMcmx3OHJUMGRhV25BakVWQUlNSm5uT3BWaHRTeUc2OExja3M?oc=5",
-      "publishedAt": "2026-12-24T07:46:22.000Z",
-      "source": "The Clinical Trial Vanguard",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Alibaba-backed AI Parkinson’s drug wins US FDA approval for clinical trials",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOTlnVGFuQktQaEVEck9rd3FEclpDMkJKTHI4dUF1Q2Jzc3ppbUQ1S0NUZVpDcWJMYXFLYzRRSTVBWkZFWFZEbXFGMjN5ZktvX2FuSEZHb0dxRzFUSmMwV3NYTHpQXzF3MkZnaTNxaWVWSGhsMFRrc25haS0zMXRTbXhtclJYOWhlSFpVekFlQkxyUU5OOS1DT3AycjlWazZPZ09uT19RdWg3N3ZCbG1MamU2bWctaW40eUdHVnN0dmNmMk9sNGdsZm1pVU9maWVS0gHQAUFVX3lxTE84X05KNzVHbWg3X3ZGcFZuaFpyUEx5a0lnc3k0QTRSODNJMGZOUjBISHR1Q3VJeFhDRWQ5SlFnQUdkTFNMeDFYMkpzbTRhZFQwXzk1eVNLU3NJc21aREZtUEpfb05NMlpfN1ltUFM2ZGx0YnpscnhfdklQWkNBdHFzMzAxNWp0Uzh6Vm02X2FTaU9uV1B3dk5ZcW5aY2dOeDd1SHU2UERpQkkyaWcyNnBGRnZnWnJ4SFp1d0lUOTRrNXNxMHMxRzRRTHFzS1Mza00?oc=5",
-      "publishedAt": "2026-12-23T11:36:14.000Z",
-      "source": "South China Morning Post",
       "category": "AI in Clinical Trials"
     }
   ]
