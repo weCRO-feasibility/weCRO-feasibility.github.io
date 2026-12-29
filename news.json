@@ -1,25 +1,18 @@
 {
-  "updatedAt": "2026-12-28T01:56:20.005Z",
+  "updatedAt": "2026-12-29T04:07:26.774Z",
   "articles": [
+    {
+      "title": "EMA’s December 14, 2026 ePI Go-Live: What the Vaccine-First Phasing Tells Sponsors About What Comes Next",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUnlrMGFQZURLZTJkMzZCSG9Oa2QxeHVkdGNHdkc0OHZIc0QwUDJZcTBkU2FBbXU0VmNHS25RRldlR205cGRScE4wdnhVWHlUZzZia2tpdDBxRzJzbUFQZ0NhU0lFUXM4UkFLa1AwYzRQUkZ2NGR1TDdBcDU2dU12Q3VSNzBJc0NCcE42NUZVbUZpMThxZWFUQ1N4cXNBS0NxanRsMkRFRllYb2dvSFZYT29YQVV6UEZ5T2h5QlVUYzEzeUFsWGJWdHgtV2p1S1Q4eGhRWUhJcnAxekZ5MlJIaTlB?oc=5",
+      "publishedAt": "2026-12-28T07:51:22.000Z",
+      "source": "The Clinical Trial Vanguard",
+      "category": "AI in Clinical Trials"
+    },
     {
       "title": "Arturo Loaiza-Bonilla Highlights AI, Precision Oncology and Global Clinical Trial Access in 2027",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qb0ZCQ2JVcVE0X3B2UUhFU3hpa1BKRG9OU2FRWE8wcjFxekU5TFJlTE5JbF9BaldpcGtpenMtYk5VVDBtOHlKelpsQWhHNWIzR3RwNXpVSW1raFlyY3RWYlM2RFJvMVUx?oc=5",
       "publishedAt": "2026-12-27T19:41:30.000Z",
       "source": "Oncodaily",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Insilico Medicine Leverages China Clinical Trial Infrastructure to Accelerate AI Drug Discovery",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNHg2cFRxVm10Ulh2bG5HQnp1UXZnaXRJUEZmQVBzRVZRb3l4OHFwQ2JWRlFhSncyRjkyNzBhRVNQYjFyZ2xscFA3MlMxaklja3AyUlZYT01wYjZzVGdYZk1zY1lyeTNWLXl4MUZQSno1WjBQYlhLSThWZDVRQUoxbHUyTGtORUV5SUNhdS0wN2JaXzl2Z2tUOU5zcDR0cTV5a3pfMUtUUk0tNHVGM3FpY2Q5UkZ2Mjd0SFljQ1RiaUY?oc=5",
-      "publishedAt": "2026-12-27T16:54:57.000Z",
-      "source": "GeneOnline",
-      "category": "AI in Clinical Trials"
-    },
-    {
-      "title": "Clinical trial AI company KairosHelix and supporters raise $15,000 for Nepal flood relief",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pZ3VrYWZnTHkxbmdkWEE2WUNjWXpXYTVidzVtVVdqVUg5MHRhZEs4MzdtenVCbHZHNW1XeGZkeHE0djZ4OGlRV3E2OXB0Vi1SeUtFbmFZQmo?oc=5",
-      "publishedAt": "2026-12-27T13:35:02.000Z",
-      "source": "Khabarhub",
       "category": "AI in Clinical Trials"
     },
     {
@@ -40,6 +33,13 @@
       "title": "Lunbotinib Gains NMPA Approval for RET Fusion-Positive Lung Cancer",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLXgySlc1eWk2aTh3TWlaM0xSQUp2V3YzTWh1MDRuQ01hbTAzNFNBdFN6WEtqLVNOSDVEanJzOG1XZWdpRnBkczNkYmphVUozUk9LV1UwWFJ4MUVKRHdMbVBvcUVlQ2xoR3RoOGF3ZmFnNjBDV2FVRHM0STJBcVpySE1VeHJtM21NbDNZaGd5NlZQaDhNY2ppbzcydEt6bHNRQ0xyWXA2TU1PZzZCMGlJ?oc=5",
       "publishedAt": "2026-12-26T07:36:22.000Z",
+      "source": "The Clinical Trial Vanguard",
+      "category": "AI in Clinical Trials"
+    },
+    {
+      "title": "Helfgott Joins Advarra AI Council, Warns Against Tool-First Approach in Clinical Trials",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVV0cG82NXZSc1dzMlc3NldaSHBYNTNlTHNiZmc1eDUtYmdvUU1DZ3JUTGhHWTl5Zk5sNTg1eXNiNFBKUi0zVHYwekhLcjF2YmJkbVBRaS1KclBxUHhfc2JnaDdkNERINUh6QUtyQnBzSDZ3ZWxiQmgzTFRlUFRJRWpPMXlmTDUwYzlJU19Yd1dENXNTbXlBZjBzT2VZaXVVUnk1NnZTeG00UlpXc0NpaUc5Si1id2pEeUdpWHI3WTBOT0ozVkNXMmp3?oc=5",
+      "publishedAt": "2026-12-24T07:46:22.000Z",
       "source": "The Clinical Trial Vanguard",
       "category": "AI in Clinical Trials"
     }
